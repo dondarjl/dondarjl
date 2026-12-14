@@ -2,7 +2,7 @@
 
 **Data Science & Engineering student · UC3M Madrid · Erasmus+ Lublin · Exchange in Wellington, New Zealand**
 
-> 🟢 AI & Data Intern @ NTT DATA New Zealand (until Nov 2026) · Incoming intern @ SATEC (Nov 2026)
+> 🟢 AI & Data Intern @ NTT DATA New Zealand (until Nov 2026) · In progess Ai intern @ SATEC (Nov 2026)
 
 I'm a fourth-year **Data Science & Engineering** student at Universidad Carlos III de Madrid, interested in turning data into decisions and in applied AI. I have hands-on experience in predictive modelling, ETL pipelines, process automation and computer vision, gained through internships and research projects.
 
